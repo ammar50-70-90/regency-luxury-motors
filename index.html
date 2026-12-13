@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!--
+    For opening the folder by double click. A browser cannot run PHP files by
+    itself, so this page goes to the home page of the running website, and
+    waits for it when it is not started yet. On a web server it steps aside
+    for index.php.
+-->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Regency Luxury Motors</title>
+    <script>
+        if (location.protocol === 'file:') {
+            /* Go to the home page as soon as the website is running */
+            const look = () => {
+                const probe = new Image();
+                probe.onload = () => location.replace('http://localhost:8000/');
+                probe.onerror = () => setTimeout(look, 1500);
+                probe.src = 'http://localhost:8000/assets/favicon.svg?' + Date.now();
+            };
+            look();
+        } else {
+            location.replace('index.php');
+        }
+    </script>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin">
+<main class="container">
+    <div class="start">
+        <img src="assets/logo-mark.svg" width="72" height="72" alt="">
+        <h1 class="h2">Regency Luxury Motors</h1>
+        <p>This website is made with PHP, so it has to be started first.</p>
+        <ol>
+            <li>In this folder, double-click <strong>Start Website.bat</strong>. A small black window opens. Keep it open.</li>
+            <li>This page then changes to the home page by itself.</li>
+        </ol>
+    </div>
+</main>
+</body>
+</html>

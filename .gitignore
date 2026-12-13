@@ -1,0 +1,14 @@
+# Visitors' personal data stays on the server. The site creates these files itself.
+/data/customers.json
+/data/orders.json
+/data/inquiries.json
+/data/bookings.json
+/data/newsletter.json
+
+# System and editor files
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+.claude/

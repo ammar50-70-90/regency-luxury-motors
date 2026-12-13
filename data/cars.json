@@ -1,0 +1,1009 @@
+[
+    {
+        "id": "mercedes-amg-g-63",
+        "lot": "12",
+        "brand": "Mercedes-AMG",
+        "model": "G 63",
+        "year": 2024,
+        "category": "SUV",
+        "status": "available",
+        "price_usd": 239000,
+        "mileage_km": 3800,
+        "exterior_color": "Night black, matte",
+        "interior": "Black nappa leather, diamond quilted",
+        "engine": "4.0-litre twin-turbo V8",
+        "power_hp": 585,
+        "acceleration_0_100": 4.5,
+        "top_speed_kmh": 220,
+        "transmission": "9-speed automatic",
+        "drivetrain": "All-wheel drive",
+        "featured": true,
+        "story": "It was drawn with a ruler in 1979 and nobody has found a reason to pick up a compass since. This one is a 2024 car in matte black, with the round lamps, the side pipes and very little chrome to spoil it. Close the door once and you will understand the appeal. It sounds like a vault.",
+        "highlights": [
+            "Matte night black with dark exterior trim",
+            "Three locking differentials",
+            "Side-exit exhausts",
+            "One owner, 3,800 kilometres"
+        ],
+        "images": [
+            {
+                "file": "1.jpg",
+                "view": "Front three-quarter",
+                "alt": "Black Mercedes-AMG G 63, front three-quarter view"
+            },
+            {
+                "file": "2.jpg",
+                "view": "Grille and lamp",
+                "alt": "Black Mercedes-AMG G 63, grille and headlamp"
+            },
+            {
+                "file": "3.jpg",
+                "view": "Wheel",
+                "alt": "Black Mercedes-AMG G 63, front wheel"
+            },
+            {
+                "file": "4.jpg",
+                "view": "Rear quarter",
+                "alt": "Black Mercedes-AMG G 63, rear quarter with the spare wheel",
+                "reference": true
+            },
+            {
+                "file": "5.jpg",
+                "view": "Cockpit",
+                "alt": "Mercedes-AMG G 63, cockpit",
+                "reference": true
+            }
+        ],
+        "ar": {
+            "engine": "V8 سعة 4.0 لتر بشاحنَي توربو",
+            "transmission": "أوتوماتيكي 9 سرعات",
+            "drivetrain": "دفع رباعي",
+            "exterior_color": "أسود ليلي مطفي",
+            "interior": "جلد نابا أسود بدرزات ماسية",
+            "story": "رُسمت بالمسطرة عام 1979، ولم يجد أحد منذ ذلك الحين سبباً لاستعمال الفرجار. هذه سيارة من موديل 2024 باللون الأسود المطفي، بمصابيحها الدائرية وعوادمها الجانبية وقليل جداً من الكروم. أغلق الباب مرة واحدة وستفهم سر جاذبيتها. صوته كصوت خزنة.",
+            "highlights": [
+                "أسود ليلي مطفي مع تفاصيل خارجية داكنة",
+                "ثلاثة تروس تفاضلية قابلة للقفل",
+                "عوادم جانبية",
+                "مالك واحد، 3,800 كيلومتر"
+            ]
+        }
+    },
+    {
+        "id": "rolls-royce-cullinan-series-ii",
+        "lot": "01",
+        "brand": "Rolls-Royce",
+        "model": "Cullinan Series II",
+        "year": 2025,
+        "category": "SUV",
+        "status": "available",
+        "price_usd": 485000,
+        "mileage_km": 1200,
+        "exterior_color": "Silver",
+        "interior": "Pale grey leather, open-pore wood",
+        "engine": "6.75-litre twin-turbo V12",
+        "power_hp": 571,
+        "acceleration_0_100": 5.2,
+        "top_speed_kmh": 250,
+        "transmission": "8-speed automatic",
+        "drivetrain": "All-wheel drive",
+        "featured": true,
+        "story": "The second chapter of the car that taught the sport utility to whisper. This example wears a quiet silver that changes with the hour, and has covered little more than the distance from Beirut to the Cedars and back, a few times over. It is the car we keep nearest the door, because people ask to sit in it and then forget to leave.",
+        "highlights": [
+            "Illuminated grille and full-height daytime lamps",
+            "23-inch part-polished wheels",
+            "Rear-hinged coach doors, closed at the touch of a button",
+            "One custodian, complete service history"
+        ],
+        "images": [
+            {
+                "file": "1.jpg",
+                "view": "Front three-quarter",
+                "alt": "Rolls-Royce Cullinan Series II, front three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "2.jpg",
+                "view": "Profile",
+                "alt": "Rolls-Royce Cullinan Series II, profile view",
+                "reference": false
+            },
+            {
+                "file": "3.jpg",
+                "view": "Rear",
+                "alt": "Rolls-Royce Cullinan Series II, rear view",
+                "reference": false
+            },
+            {
+                "file": "4.jpg",
+                "view": "Front",
+                "alt": "Rolls-Royce Cullinan Series II, front view",
+                "reference": false
+            },
+            {
+                "file": "5.jpg",
+                "view": "Grille and lamp",
+                "alt": "Rolls-Royce Cullinan Series II, grille and lamp",
+                "reference": false
+            }
+        ],
+        "ar": {
+            "engine": "V12 سعة 6.75 لتر بشاحنَي توربو",
+            "transmission": "أوتوماتيكي 8 سرعات",
+            "drivetrain": "دفع رباعي",
+            "exterior_color": "فضي",
+            "interior": "جلد رمادي فاتح وخشب بمسام مفتوحة",
+            "story": "الفصل الثاني من السيارة التي علّمت الدفع الرباعي كيف يهمس. ترتدي هذه النسخة لوناً فضياً هادئاً يتبدل مع ساعات النهار، ولم تقطع إلا ما يزيد قليلاً على بضع رحلات بين بيروت والأرز. نضعها الأقرب إلى الباب، لأن الناس يطلبون الجلوس فيها ثم ينسون المغادرة.",
+            "highlights": [
+                "شبك مضاء ومصابيح نهارية بكامل الارتفاع",
+                "عجلات 23 بوصة مصقولة جزئياً",
+                "أبواب خلفية تُفتح عكسياً وتُغلق بلمسة زر",
+                "مالك واحد وسجل صيانة كامل"
+            ]
+        }
+    },
+    {
+        "id": "rolls-royce-spectre",
+        "lot": "02",
+        "brand": "Rolls-Royce",
+        "model": "Spectre",
+        "year": 2024,
+        "category": "Coupé",
+        "status": "available",
+        "price_usd": 465000,
+        "mileage_km": 3400,
+        "exterior_color": "Gunmetal",
+        "interior": "Ivory leather, black lacquer",
+        "engine": "Dual electric motors, 102 kWh battery",
+        "power_hp": 584,
+        "acceleration_0_100": 4.5,
+        "top_speed_kmh": 250,
+        "transmission": "Single-speed",
+        "drivetrain": "All-wheel drive",
+        "featured": true,
+        "story": "Rolls-Royce spent a century removing noise from the motor car. Spectre simply finishes the sentence. Long, low and almost unnervingly calm, it is the first electric car we have accepted into the gallery, and we did not deliberate for long.",
+        "highlights": [
+            "First fully electric Rolls-Royce",
+            "Widest grille ever fitted to the marque",
+            "Starlight doors and headliner",
+            "Home charging installed by our team"
+        ],
+        "images": [
+            {
+                "file": "1.jpg",
+                "view": "Front three-quarter",
+                "alt": "Rolls-Royce Spectre, front three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "2.jpg",
+                "view": "Profile",
+                "alt": "Rolls-Royce Spectre, profile view",
+                "reference": false
+            },
+            {
+                "file": "3.jpg",
+                "view": "Rear three-quarter",
+                "alt": "Rolls-Royce Spectre, rear three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "4.jpg",
+                "view": "Cabin",
+                "alt": "Rolls-Royce Spectre, cabin",
+                "reference": true
+            },
+            {
+                "file": "5.jpg",
+                "view": "Mascot",
+                "alt": "Rolls-Royce Spectre, mascot",
+                "reference": false
+            }
+        ],
+        "ar": {
+            "engine": "محركان كهربائيان، بطارية 102 كيلوواط ساعة",
+            "transmission": "سرعة واحدة",
+            "drivetrain": "دفع رباعي",
+            "exterior_color": "رمادي معدني داكن",
+            "interior": "جلد عاجي ولكر أسود",
+            "story": "أمضت رولز رويس قرناً وهي تزيل الضجيج من السيارة، وسبكتر تُكمل الجملة ببساطة. طويلة ومنخفضة وهادئة إلى حد يثير الدهشة، وهي أول سيارة كهربائية نقبلها في الصالة، ولم نتردد طويلاً.",
+            "highlights": [
+                "أول رولز رويس كهربائية بالكامل",
+                "أعرض شبك في تاريخ العلامة",
+                "أبواب وسقف بإضاءة النجوم",
+                "تركيب الشاحن المنزلي على يد فريقنا"
+            ]
+        }
+    },
+    {
+        "id": "mercedes-maybach-s-680",
+        "lot": "03",
+        "brand": "Mercedes-Maybach",
+        "model": "S 680",
+        "year": 2022,
+        "category": "Limousine",
+        "status": "available",
+        "price_usd": 229000,
+        "mileage_km": 18400,
+        "exterior_color": "Black over white",
+        "interior": "White nappa leather, piano lacquer",
+        "engine": "6.0-litre twin-turbo V12",
+        "power_hp": 612,
+        "acceleration_0_100": 4.5,
+        "top_speed_kmh": 250,
+        "transmission": "9-speed automatic",
+        "drivetrain": "All-wheel drive",
+        "featured": false,
+        "story": "A car chosen from the back seat. The two-tone division is laid down by hand and takes the better part of a week; the rear cabin, finished entirely in white, takes rather less time to persuade. Twelve cylinders are present, though you may have to ask.",
+        "highlights": [
+            "Hand-finished two-tone paint",
+            "Reclining executive rear seats with calf rests",
+            "Rear-seat entertainment and folding tables",
+            "Maybach forged wheels"
+        ],
+        "images": [
+            {
+                "file": "1.jpg",
+                "view": "Front three-quarter",
+                "alt": "Mercedes-Maybach S 680, front three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "2.jpg",
+                "view": "Rear three-quarter",
+                "alt": "Mercedes-Maybach S 680, rear three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "3.jpg",
+                "view": "Rear cabin",
+                "alt": "Mercedes-Maybach S 680, rear cabin",
+                "reference": false
+            },
+            {
+                "file": "4.jpg",
+                "view": "Cockpit",
+                "alt": "Mercedes-Maybach S 680, cockpit",
+                "reference": false
+            },
+            {
+                "file": "5.jpg",
+                "view": "Grille and lamp",
+                "alt": "Mercedes-Maybach S 680, grille and lamp",
+                "reference": false
+            }
+        ],
+        "ar": {
+            "engine": "V12 سعة 6.0 لتر بشاحنَي توربو",
+            "transmission": "أوتوماتيكي 9 سرعات",
+            "drivetrain": "دفع رباعي",
+            "exterior_color": "أسود فوق أبيض",
+            "interior": "جلد نابا أبيض ولكر بيانو",
+            "story": "سيارة تُختار من المقعد الخلفي. يُرسم الخط الفاصل بين اللونين باليد ويستغرق معظم الأسبوع، أما المقصورة الخلفية البيضاء بالكامل فتقنعك في وقت أقصر بكثير. الأسطوانات الاثنتا عشرة حاضرة، لكن قد تضطر إلى السؤال عنها.",
+            "highlights": [
+                "طلاء بلونين منفَّذ يدوياً",
+                "مقعدان خلفيان قابلان للإمالة مع مسند للساقين",
+                "شاشات خلفية وطاولات قابلة للطي",
+                "عجلات مايباخ مطروقة"
+            ]
+        }
+    },
+    {
+        "id": "bentley-continental-gt-speed",
+        "lot": "04",
+        "brand": "Bentley",
+        "model": "Continental GT Speed",
+        "year": 2025,
+        "category": "Grand Tourer",
+        "status": "available",
+        "price_usd": 339000,
+        "mileage_km": 900,
+        "exterior_color": "Deep navy",
+        "interior": "Linen leather, dark veneer",
+        "engine": "4.0-litre twin-turbo V8 plug-in hybrid",
+        "power_hp": 782,
+        "acceleration_0_100": 3.2,
+        "top_speed_kmh": 335,
+        "transmission": "8-speed dual-clutch",
+        "drivetrain": "All-wheel drive",
+        "featured": false,
+        "story": "Crewe's idea of urgency: seven hundred and eighty-two horsepower, delivered in a lounge suit. It will leave the city on electric power alone and cross a border before lunch. The navy is so deep that most visitors take it for black until the doors open onto the pale cabin.",
+        "highlights": [
+            "Up to 81 km of electric range",
+            "All-wheel steering and active anti-roll control",
+            "22-inch Speed wheels",
+            "Balance of manufacturer's warranty"
+        ],
+        "images": [
+            {
+                "file": "1.jpg",
+                "view": "Front three-quarter",
+                "alt": "Bentley Continental GT Speed, front three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "2.jpg",
+                "view": "Profile",
+                "alt": "Bentley Continental GT Speed, profile view",
+                "reference": true
+            },
+            {
+                "file": "3.jpg",
+                "view": "Rear three-quarter",
+                "alt": "Bentley Continental GT Speed, rear three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "4.jpg",
+                "view": "Grille and lamp",
+                "alt": "Bentley Continental GT Speed, grille and lamp",
+                "reference": false
+            },
+            {
+                "file": "5.jpg",
+                "view": "Wheel",
+                "alt": "Bentley Continental GT Speed, wheel",
+                "reference": false
+            }
+        ],
+        "ar": {
+            "engine": "V8 سعة 4.0 لتر هجين قابل للشحن",
+            "transmission": "8 سرعات بقابض مزدوج",
+            "drivetrain": "دفع رباعي",
+            "exterior_color": "كحلي عميق",
+            "interior": "جلد بلون الكتان وقشرة خشب داكنة",
+            "story": "هكذا تفهم كرو معنى العجلة: 782 حصاناً ببدلة أنيقة. تغادر المدينة بالكهرباء وحدها وتعبر الحدود قبل الغداء. الكحلي عميق إلى حد أن معظم الزوار يظنونه أسود، إلى أن تُفتح الأبواب على المقصورة الفاتحة.",
+            "highlights": [
+                "مدى كهربائي حتى 81 كم",
+                "توجيه بالعجلات الأربع وتحكم نشط بالميلان",
+                "عجلات Speed قياس 22 بوصة",
+                "ما تبقى من ضمان الشركة الصانعة"
+            ]
+        }
+    },
+    {
+        "id": "aston-martin-vanquish",
+        "lot": "05",
+        "brand": "Aston Martin",
+        "model": "Vanquish",
+        "year": 2025,
+        "category": "Grand Tourer",
+        "status": "available",
+        "price_usd": 459000,
+        "mileage_km": 650,
+        "exterior_color": "Deep metallic red",
+        "interior": "Sand leather, carbon fibre",
+        "engine": "5.2-litre twin-turbo V12",
+        "power_hp": 835,
+        "acceleration_0_100": 3.3,
+        "top_speed_kmh": 345,
+        "transmission": "8-speed automatic",
+        "drivetrain": "Rear-wheel drive",
+        "featured": true,
+        "story": "Aston Martin reserves this name for its best work, and uses it sparingly. The bonnet alone is an argument in favour of the front-engined car. Fewer than a thousand will be built each year; this one, in a red that deepens towards burgundy in the evening, is ours to place.",
+        "highlights": [
+            "Production limited to under 1,000 cars a year",
+            "Bronze-finish forged 21-inch wheels",
+            "Carbon-ceramic brakes",
+            "Full-length panoramic glass roof"
+        ],
+        "images": [
+            {
+                "file": "1.jpg",
+                "view": "Front three-quarter",
+                "alt": "Aston Martin Vanquish, front three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "2.jpg",
+                "view": "Rear three-quarter",
+                "alt": "Aston Martin Vanquish, rear three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "3.jpg",
+                "view": "Rear",
+                "alt": "Aston Martin Vanquish, rear view",
+                "reference": false
+            },
+            {
+                "file": "4.jpg",
+                "view": "Cabin",
+                "alt": "Aston Martin Vanquish, cabin",
+                "reference": true
+            },
+            {
+                "file": "5.jpg",
+                "view": "Front",
+                "alt": "Aston Martin Vanquish, front view",
+                "reference": false
+            }
+        ],
+        "ar": {
+            "engine": "V12 سعة 5.2 لتر بشاحنَي توربو",
+            "transmission": "أوتوماتيكي 8 سرعات",
+            "drivetrain": "دفع خلفي",
+            "exterior_color": "أحمر معدني عميق",
+            "interior": "جلد رملي وألياف الكربون",
+            "story": "تحتفظ أستون مارتن بهذا الاسم لأفضل أعمالها، ولا تستعمله إلا نادراً. غطاء المحرك وحده حجة لصالح السيارة ذات المحرك الأمامي. يُصنع منها أقل من ألف سيارة سنوياً، وهذه، بأحمرها الذي يميل إلى الخمري عند المساء، بين أيدينا لنختار صاحبها.",
+            "highlights": [
+                "إنتاج يقل عن 1,000 سيارة سنوياً",
+                "عجلات مطروقة 21 بوصة بلون برونزي",
+                "مكابح كربون سيراميك",
+                "سقف زجاجي بانورامي بكامل الطول"
+            ]
+        }
+    },
+    {
+        "id": "ferrari-purosangue",
+        "lot": "06",
+        "brand": "Ferrari",
+        "model": "Purosangue",
+        "year": 2024,
+        "category": "SUV",
+        "status": "reserved",
+        "price_usd": 598000,
+        "mileage_km": 4100,
+        "exterior_color": "Matte silver",
+        "interior": "Charcoal leather",
+        "engine": "6.5-litre naturally aspirated V12",
+        "power_hp": 725,
+        "acceleration_0_100": 3.3,
+        "top_speed_kmh": 310,
+        "transmission": "8-speed dual-clutch",
+        "drivetrain": "All-wheel drive",
+        "featured": false,
+        "story": "Maranello would rather you did not call it an SUV, and after a morning on the mountain road to Faraya you may agree. Four true seats, rear-hinged doors and a naturally aspirated V12 that reaches past eight thousand revolutions. There is no other car that answers the same description.",
+        "highlights": [
+            "Naturally aspirated V12 with no hybrid assistance",
+            "Rear-hinged electric back doors",
+            "Active suspension without anti-roll bars",
+            "Satin exterior finish, professionally protected"
+        ],
+        "images": [
+            {
+                "file": "1.jpg",
+                "view": "Front three-quarter",
+                "alt": "Ferrari Purosangue, front three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "2.jpg",
+                "view": "Rear three-quarter",
+                "alt": "Ferrari Purosangue, rear three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "3.jpg",
+                "view": "Cabin",
+                "alt": "Ferrari Purosangue, cabin",
+                "reference": true
+            },
+            {
+                "file": "4.jpg",
+                "view": "Cockpit",
+                "alt": "Ferrari Purosangue, cockpit",
+                "reference": true
+            },
+            {
+                "file": "5.jpg",
+                "view": "Lamp and wheel",
+                "alt": "Ferrari Purosangue, lamp and wheel",
+                "reference": false
+            }
+        ],
+        "ar": {
+            "engine": "V12 سعة 6.5 لتر بسحب طبيعي",
+            "transmission": "8 سرعات بقابض مزدوج",
+            "drivetrain": "دفع رباعي",
+            "exterior_color": "فضي مطفي",
+            "interior": "جلد رمادي فحمي",
+            "story": "تفضّل مارانيلو ألا تسميها سيارة دفع رباعي، وبعد صباح على طريق فاريا الجبلي قد توافقها الرأي. أربعة مقاعد حقيقية، وأبواب خلفية تُفتح عكسياً، ومحرك V12 بسحب طبيعي يتجاوز ثمانية آلاف دورة. لا توجد سيارة أخرى ينطبق عليها هذا الوصف.",
+            "highlights": [
+                "محرك V12 بسحب طبيعي من دون مساعدة هجينة",
+                "أبواب خلفية كهربائية تُفتح عكسياً",
+                "تعليق نشط من دون قضبان مقاومة الميلان",
+                "طلاء خارجي ساتان بحماية احترافية"
+            ]
+        }
+    },
+    {
+        "id": "ferrari-296-gtb",
+        "lot": "07",
+        "brand": "Ferrari",
+        "model": "296 GTB",
+        "year": 2023,
+        "category": "Supercar",
+        "status": "available",
+        "price_usd": 345000,
+        "mileage_km": 6800,
+        "exterior_color": "Matte red",
+        "interior": "Tan leather, carbon fibre",
+        "engine": "3.0-litre twin-turbo V6 plug-in hybrid",
+        "power_hp": 830,
+        "acceleration_0_100": 2.9,
+        "top_speed_kmh": 330,
+        "transmission": "8-speed dual-clutch",
+        "drivetrain": "Rear-wheel drive",
+        "featured": false,
+        "story": "Engineers at the factory nicknamed its engine the little V12, which is not a compliment they give lightly. The 296 is compact, quick to answer and entirely without theatrics. In matte red, the surfaces read almost like clay before firing.",
+        "highlights": [
+            "120-degree V6 with electric motor",
+            "Up to 25 km of silent electric running",
+            "Satin red exterior",
+            "Carbon-fibre driver zone"
+        ],
+        "images": [
+            {
+                "file": "1.jpg",
+                "view": "Front three-quarter",
+                "alt": "Ferrari 296 GTB, front three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "2.jpg",
+                "view": "Rear three-quarter",
+                "alt": "Ferrari 296 GTB, rear three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "3.jpg",
+                "view": "Cockpit",
+                "alt": "Ferrari 296 GTB, cockpit",
+                "reference": true
+            },
+            {
+                "file": "4.jpg",
+                "view": "Passenger display",
+                "alt": "Ferrari 296 GTB, passenger display",
+                "reference": true
+            },
+            {
+                "file": "5.jpg",
+                "view": "Lamp and intake",
+                "alt": "Ferrari 296 GTB, lamp and intake",
+                "reference": false
+            }
+        ],
+        "ar": {
+            "engine": "V6 سعة 3.0 لتر هجين قابل للشحن",
+            "transmission": "8 سرعات بقابض مزدوج",
+            "drivetrain": "دفع خلفي",
+            "exterior_color": "أحمر مطفي",
+            "interior": "جلد بني فاتح وألياف الكربون",
+            "story": "لقّب مهندسو المصنع محركها بـ«V12 الصغير»، وهو مديح لا يمنحونه بسهولة. 296 صغيرة الحجم، سريعة الاستجابة، وبعيدة كل البعد عن الاستعراض. وبالأحمر المطفي تبدو سطوحها كالطين قبل أن يدخل الفرن.",
+            "highlights": [
+                "محرك V6 بزاوية 120 درجة مع محرك كهربائي",
+                "حتى 25 كم من القيادة الكهربائية الصامتة",
+                "لون خارجي أحمر ساتان",
+                "مقصورة سائق من ألياف الكربون"
+            ]
+        }
+    },
+    {
+        "id": "lamborghini-revuelto",
+        "lot": "08",
+        "brand": "Lamborghini",
+        "model": "Revuelto",
+        "year": 2024,
+        "category": "Supercar",
+        "status": "available",
+        "price_usd": 735000,
+        "mileage_km": 1900,
+        "exterior_color": "Yellow",
+        "interior": "Black leather, tan accents",
+        "engine": "6.5-litre V12 with three electric motors",
+        "power_hp": 1015,
+        "acceleration_0_100": 2.5,
+        "top_speed_kmh": 350,
+        "transmission": "8-speed dual-clutch",
+        "drivetrain": "All-wheel drive",
+        "featured": true,
+        "story": "Every generation is allotted one great Lamborghini, and this is ours. A V12 that breathes for itself, three electric motors, and a silhouette no one has ever needed explained. We hang it alone in the east room. It does not share attention well.",
+        "highlights": [
+            "Naturally aspirated V12 with hybrid assistance",
+            "Carbon-fibre monofuselage",
+            "Scissor doors",
+            "Carbon-ceramic brakes"
+        ],
+        "images": [
+            {
+                "file": "1.jpg",
+                "view": "Front three-quarter",
+                "alt": "Lamborghini Revuelto, front three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "2.jpg",
+                "view": "Profile",
+                "alt": "Lamborghini Revuelto, profile view",
+                "reference": false
+            },
+            {
+                "file": "3.jpg",
+                "view": "Rear three-quarter",
+                "alt": "Lamborghini Revuelto, rear three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "4.jpg",
+                "view": "Cabin",
+                "alt": "Lamborghini Revuelto, cabin",
+                "reference": true
+            },
+            {
+                "file": "5.jpg",
+                "view": "Wheel and sill",
+                "alt": "Lamborghini Revuelto, wheel and sill",
+                "reference": false
+            }
+        ],
+        "ar": {
+            "engine": "V12 سعة 6.5 لتر مع ثلاثة محركات كهربائية",
+            "transmission": "8 سرعات بقابض مزدوج",
+            "drivetrain": "دفع رباعي",
+            "exterior_color": "أصفر",
+            "interior": "جلد أسود بلمسات بنية",
+            "story": "لكل جيل لامبورغيني عظيمة واحدة، وهذه هي سيارتنا. محرك V12 يتنفس وحده، وثلاثة محركات كهربائية، وهيئة لم تحتج يوماً إلى شرح. نعرضها وحدها في الغرفة الشرقية، فهي لا تجيد مشاركة الانتباه.",
+            "highlights": [
+                "محرك V12 بسحب طبيعي ومساعدة هجينة",
+                "هيكل أحادي من ألياف الكربون",
+                "أبواب مقصّية",
+                "مكابح كربون سيراميك"
+            ]
+        }
+    },
+    {
+        "id": "lamborghini-urus-se",
+        "lot": "09",
+        "brand": "Lamborghini",
+        "model": "Urus SE",
+        "year": 2025,
+        "category": "SUV",
+        "status": "available",
+        "price_usd": 289000,
+        "mileage_km": 2200,
+        "exterior_color": "White",
+        "interior": "Black leather, contrast stitching",
+        "engine": "4.0-litre twin-turbo V8 plug-in hybrid",
+        "power_hp": 800,
+        "acceleration_0_100": 3.4,
+        "top_speed_kmh": 312,
+        "transmission": "8-speed automatic",
+        "drivetrain": "All-wheel drive",
+        "featured": false,
+        "story": "The sensible Lamborghini, which is to say it has five seats and a boot. In hybrid form the Urus has found some manners: it will slip out of a sleeping street on electricity and save its voice for the coast road. White suits it better than it has any right to.",
+        "highlights": [
+            "More than 60 km of electric range",
+            "Revised front and tail design",
+            "23-inch wheels with red calipers",
+            "Air suspension with rally and snow modes"
+        ],
+        "images": [
+            {
+                "file": "1.jpg",
+                "view": "Front three-quarter",
+                "alt": "Lamborghini Urus SE, front three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "2.jpg",
+                "view": "Rear three-quarter",
+                "alt": "Lamborghini Urus SE, rear three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "3.jpg",
+                "view": "Lamp and intake",
+                "alt": "Lamborghini Urus SE, lamp and intake",
+                "reference": false
+            },
+            {
+                "file": "4.jpg",
+                "view": "Rear lamp",
+                "alt": "Lamborghini Urus SE, rear lamp",
+                "reference": false
+            }
+        ],
+        "ar": {
+            "engine": "V8 سعة 4.0 لتر هجين قابل للشحن",
+            "transmission": "أوتوماتيكي 8 سرعات",
+            "drivetrain": "دفع رباعي",
+            "exterior_color": "أبيض",
+            "interior": "جلد أسود بدرزات متباينة",
+            "story": "هي لامبورغيني العاقلة، أي أن لها خمسة مقاعد وصندوقاً. وبنسختها الهجينة اكتسبت أوروس بعض التهذيب: تنسلّ من شارع نائم بالكهرباء وتدّخر صوتها لطريق البحر. والأبيض يليق بها أكثر مما يحق له.",
+            "highlights": [
+                "أكثر من 60 كم من المدى الكهربائي",
+                "تصميم جديد للواجهتين الأمامية والخلفية",
+                "عجلات 23 بوصة بملاقط حمراء",
+                "تعليق هوائي بوضعَي الرالي والثلج"
+            ]
+        }
+    },
+    {
+        "id": "mclaren-750s",
+        "lot": "10",
+        "brand": "McLaren",
+        "model": "750S",
+        "year": 2024,
+        "category": "Supercar",
+        "status": "reserved",
+        "price_usd": 348000,
+        "mileage_km": 3100,
+        "exterior_color": "Papaya orange",
+        "interior": "Black Alcantara, contrast piping",
+        "engine": "4.0-litre twin-turbo V8",
+        "power_hp": 750,
+        "acceleration_0_100": 2.8,
+        "top_speed_kmh": 332,
+        "transmission": "7-speed dual-clutch",
+        "drivetrain": "Rear-wheel drive",
+        "featured": false,
+        "story": "Lightness is an expensive habit. The 750S is built around a carbon tub, weighs less than most family hatchbacks, and steers with a clarity that others describe and few achieve. Finished in the colour the team has raced in since the sixties.",
+        "highlights": [
+            "Dry weight of 1,277 kg",
+            "Hydraulic power steering",
+            "Carbon racing seats",
+            "Active rear wing"
+        ],
+        "images": [
+            {
+                "file": "1.jpg",
+                "view": "Front three-quarter",
+                "alt": "McLaren 750S, front three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "2.jpg",
+                "view": "Front",
+                "alt": "McLaren 750S, front view",
+                "reference": false
+            },
+            {
+                "file": "3.jpg",
+                "view": "Rear three-quarter",
+                "alt": "McLaren 750S, rear three-quarter view",
+                "reference": true
+            },
+            {
+                "file": "4.jpg",
+                "view": "Cabin",
+                "alt": "McLaren 750S, cabin",
+                "reference": true
+            },
+            {
+                "file": "5.jpg",
+                "view": "Lamp",
+                "alt": "McLaren 750S, lamp",
+                "reference": false
+            }
+        ],
+        "ar": {
+            "engine": "V8 سعة 4.0 لتر بشاحنَي توربو",
+            "transmission": "7 سرعات بقابض مزدوج",
+            "drivetrain": "دفع خلفي",
+            "exterior_color": "برتقالي بابايا",
+            "interior": "ألكانتارا سوداء بحواف متباينة",
+            "story": "الخفة عادة مكلفة. بُنيت 750S حول هيكل من الكربون، وتزن أقل من معظم السيارات العائلية الصغيرة، وتنقاد بصفاء يصفه كثيرون ويبلغه قليلون. وهي باللون الذي يسابق به الفريق منذ الستينيات.",
+            "highlights": [
+                "وزن جاف 1,277 كغ",
+                "توجيه هيدروليكي",
+                "مقاعد سباق من الكربون",
+                "جناح خلفي نشط"
+            ]
+        }
+    },
+    {
+        "id": "porsche-911-turbo-s",
+        "lot": "11",
+        "brand": "Porsche",
+        "model": "911 Turbo S",
+        "year": 2026,
+        "category": "Coupé",
+        "status": "available",
+        "price_usd": 289000,
+        "mileage_km": 80,
+        "exterior_color": "Slate grey metallic",
+        "interior": "Black leather",
+        "engine": "3.6-litre twin-turbo flat-six hybrid",
+        "power_hp": 711,
+        "acceleration_0_100": 2.5,
+        "top_speed_kmh": 322,
+        "transmission": "8-speed dual-clutch",
+        "drivetrain": "All-wheel drive",
+        "featured": false,
+        "story": "Sixty years of refinement applied to a single idea. The current Turbo S is the most powerful series 911 yet made, and remains the only car in the gallery you could reasonably use every day of the year. Delivery mileage only.",
+        "highlights": [
+            "T-Hybrid system with twin electric turbochargers",
+            "Titanium exhaust",
+            "Centre-lock wheels",
+            "Delivery mileage"
+        ],
+        "images": [
+            {
+                "file": "1.jpg",
+                "view": "Front three-quarter",
+                "alt": "Porsche 911 Turbo S, front three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "2.jpg",
+                "view": "Profile",
+                "alt": "Porsche 911 Turbo S, profile view",
+                "reference": false
+            },
+            {
+                "file": "3.jpg",
+                "view": "Rear three-quarter",
+                "alt": "Porsche 911 Turbo S, rear three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "4.jpg",
+                "view": "Rear light bar",
+                "alt": "Porsche 911 Turbo S, rear light bar",
+                "reference": true
+            },
+            {
+                "file": "5.jpg",
+                "view": "Lamp and wheel",
+                "alt": "Porsche 911 Turbo S, lamp and wheel",
+                "reference": false
+            }
+        ],
+        "ar": {
+            "engine": "ست أسطوانات متقابلة سعة 3.6 لتر هجين",
+            "transmission": "8 سرعات بقابض مزدوج",
+            "drivetrain": "دفع رباعي",
+            "exterior_color": "رمادي أردوازي معدني",
+            "interior": "جلد أسود",
+            "story": "ستون عاماً من الصقل لفكرة واحدة. Turbo S الحالية هي أقوى 911 إنتاجية حتى الآن، وتبقى السيارة الوحيدة في الصالة التي يمكنك أن تستعملها فعلاً كل يوم من أيام السنة. لم تقطع سوى مسافة التسليم.",
+            "highlights": [
+                "نظام T-Hybrid بشاحنَي توربو كهربائيين",
+                "عادم من التيتانيوم",
+                "عجلات بصامولة مركزية",
+                "مسافة التسليم فقط"
+            ]
+        }
+    },
+    {
+        "id": "range-rover-sv",
+        "lot": "13",
+        "brand": "Range Rover",
+        "model": "SV",
+        "year": 2024,
+        "category": "SUV",
+        "status": "available",
+        "price_usd": 234000,
+        "mileage_km": 9700,
+        "exterior_color": "Pearl white",
+        "interior": "Light near-aniline leather",
+        "engine": "4.4-litre twin-turbo V8",
+        "power_hp": 615,
+        "acceleration_0_100": 4.6,
+        "top_speed_kmh": 261,
+        "transmission": "8-speed automatic",
+        "drivetrain": "All-wheel drive",
+        "featured": false,
+        "story": "The long-wheelbase SV, by the marque's own bespoke division. Bronze accents, a ceramic-topped selector and rear seats that were plainly designed by someone who is driven. It arrives at a mountain house and an embassy with the same composure.",
+        "highlights": [
+            "Long wheelbase with SV Signature Suite",
+            "Satin bronze exterior detailing",
+            "Ceramic controls",
+            "23-inch forged wheels"
+        ],
+        "images": [
+            {
+                "file": "1.jpg",
+                "view": "Front three-quarter",
+                "alt": "Range Rover SV, front three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "2.jpg",
+                "view": "Profile",
+                "alt": "Range Rover SV, profile view",
+                "reference": false
+            },
+            {
+                "file": "3.jpg",
+                "view": "Rear three-quarter",
+                "alt": "Range Rover SV, rear three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "4.jpg",
+                "view": "Grille",
+                "alt": "Range Rover SV, grille",
+                "reference": false
+            },
+            {
+                "file": "5.jpg",
+                "view": "Wheel",
+                "alt": "Range Rover SV, wheel",
+                "reference": false
+            }
+        ],
+        "ar": {
+            "engine": "V8 سعة 4.4 لتر بشاحنَي توربو",
+            "transmission": "أوتوماتيكي 8 سرعات",
+            "drivetrain": "دفع رباعي",
+            "exterior_color": "أبيض لؤلؤي",
+            "interior": "جلد فاتح شبه أنيلين",
+            "story": "نسخة SV بقاعدة عجلات طويلة، من قسم الطلبات الخاصة لدى العلامة نفسها. لمسات برونزية، ومقبض ناقل حركة مكسو بالسيراميك، ومقاعد خلفية صمّمها بوضوح شخص له سائق. تصل إلى بيت جبلي أو إلى سفارة بالوقار نفسه.",
+            "highlights": [
+                "قاعدة عجلات طويلة مع جناح SV Signature",
+                "تفاصيل خارجية برونزية ساتان",
+                "أزرار من السيراميك",
+                "عجلات مطروقة 23 بوصة"
+            ]
+        }
+    },
+    {
+        "id": "bugatti-chiron-super-sport",
+        "lot": "14",
+        "brand": "Bugatti",
+        "model": "Chiron Super Sport",
+        "year": 2022,
+        "category": "Hypercar",
+        "status": "available",
+        "price_usd": null,
+        "mileage_km": 2350,
+        "exterior_color": "Black",
+        "interior": "Tan and black leather",
+        "engine": "8.0-litre quad-turbo W16",
+        "power_hp": 1600,
+        "acceleration_0_100": 2.4,
+        "top_speed_kmh": 440,
+        "transmission": "7-speed dual-clutch",
+        "drivetrain": "All-wheel drive",
+        "featured": true,
+        "story": "The last great expression of sixteen cylinders. The Super Sport was shaped for a single purpose, to remain composed at speeds most aircraft use for take-off, and its extended tail is the evidence. It is shown by appointment, in a closed room, to one party at a time.",
+        "highlights": [
+            "Longtail bodywork",
+            "Quad-turbocharged W16",
+            "Top speed of 440 km/h",
+            "Shown by private appointment only"
+        ],
+        "images": [
+            {
+                "file": "1.jpg",
+                "view": "Front three-quarter",
+                "alt": "Bugatti Chiron Super Sport, front three-quarter view",
+                "reference": false
+            },
+            {
+                "file": "2.jpg",
+                "view": "Front",
+                "alt": "Bugatti Chiron Super Sport, front view",
+                "reference": false
+            },
+            {
+                "file": "3.jpg",
+                "view": "Cabin through the glass",
+                "alt": "Bugatti Chiron Super Sport, cabin through the glass",
+                "reference": false
+            },
+            {
+                "file": "4.jpg",
+                "view": "Grille",
+                "alt": "Bugatti Chiron Super Sport, grille",
+                "reference": false
+            }
+        ],
+        "ar": {
+            "engine": "W16 سعة 8.0 لتر بأربعة شواحن توربو",
+            "transmission": "7 سرعات بقابض مزدوج",
+            "drivetrain": "دفع رباعي",
+            "exterior_color": "أسود",
+            "interior": "جلد بني وأسود",
+            "story": "آخر تعبير عظيم عن ست عشرة أسطوانة. صُمّمت Super Sport لغاية واحدة، أن تبقى متزنة عند سرعات تقلع بها معظم الطائرات، وذيلها الممدود هو الدليل. تُعرض بموعد، في غرفة مغلقة، لضيف واحد في كل مرة.",
+            "highlights": [
+                "هيكل بذيل ممدود",
+                "محرك W16 بأربعة شواحن توربو",
+                "سرعة قصوى 440 كم/س",
+                "تُعرض بموعد خاص فقط"
+            ]
+        }
+    }
+]

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 226 64">
+  <rect width="64" height="64" rx="18" fill="#8B1E2D"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 48V17h12.5a10 10 0 0 1 0 20H22M33 37l11 11" stroke="#FFFFFF" stroke-width="8"/>
+    <path d="M22 48V17h12.5a10 10 0 0 1 0 20H22M33 37l11 11" stroke="#8B1E2D" stroke-width="2.2"/>
+  </g>
+  <text x="79" y="36" font-family="Urbanist, Century Gothic, sans-serif" font-size="34" font-weight="600" letter-spacing="-0.8" fill="currentColor">Regency</text>
+  <text x="80" y="56" font-family="Urbanist, Century Gothic, sans-serif" font-size="15" font-weight="500" letter-spacing="1.35" fill="currentColor" opacity="0.72">Luxury Motors</text>
+</svg>
